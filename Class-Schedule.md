@@ -1,7 +1,5 @@
 **Hands‐On Tech: Using Robots and Virtual Reality to Explore Our Planet**
 
-Class Schedule 
-
 **Monday | June 23**
 * Welcome
 * Introductions
