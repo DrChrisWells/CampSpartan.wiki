@@ -1,1 +1,2 @@
-Welcome to the CampSpartan wiki!
+Camp Spartan 2025
+Hands‐On Tech: Using Robots and Virtual Reality to Explore Our Planet
