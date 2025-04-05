@@ -9,6 +9,9 @@ Welcome!
 * Introduce ways robots are used in exploration
 * Build Doodle bots
 * Introduce Snap Circuits – basic electrical theory
+* Series circuits
+* Parallel circuits
+* Ohm's law
 * Introduce drone
 * Homework – TRUST
 
